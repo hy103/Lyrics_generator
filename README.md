@@ -1,0 +1,1 @@
+### This repository consits of the building a lyrics generator in the style of famous lyrisicit Sirivennela Seetharama Sasttry. Sirivennela has predominatly contributed to telugu film lyrics and gave a new vision and fame to the language.
